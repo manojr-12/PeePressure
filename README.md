@@ -4,6 +4,14 @@ A pixel-art game about the most important decision in a crowded restroom. Which 
 
 Start with a practice round, then take on 45 randomized rounds with three hearts. Early on, leave as much space as you can. Later, the lights go out, people swap places, and a dirty urinal might be your best option.
 
+## Screenshots
+
+![Round 3 on desktop. Four spots are open, with a yellow spill between a sleeper and a DJ.](screenshots/pick-a-urinal.png)
+
+| Lights Out | Final Flush | Scorecard |
+| :---: | :---: | :---: |
+| ![Round 23 on mobile. Memorize the lineup before the lights go out.](screenshots/lights-out.png) | ![Round 44 on mobile. Pick two spots as one neighbor leaves and another arrives.](screenshots/final-flush.png) | ![Campaign complete with 9,835 points and a shareable scorecard.](screenshots/scorecard.png) |
+
 ## Play locally
 
 Open [index.html](index.html) in a browser, or run a local server from the project directory with Python 3.
